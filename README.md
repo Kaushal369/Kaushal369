@@ -69,6 +69,9 @@ I enjoy designing backend architectures, developing RESTful APIs, and building m
 
 ---
 
+### 👀 Profile Visitors
+
+![Profile Views](https://komarev.com/ghpvc/?username=Kaushal369&color=blueviolet&style=for-the-badge)
 
 ---
 
