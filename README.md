@@ -48,8 +48,6 @@ I enjoy designing backend architectures, developing RESTful APIs, and building m
 
 ---
 
----
-
 ### 🛠️ Technologies & Tools
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
@@ -75,9 +73,10 @@ I enjoy designing backend architectures, developing RESTful APIs, and building m
 
 ---
 
-### 📈 Contribution Activity
+### 📈 GitHub Contribution Graph
 
-![Kaushal's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Kaushal369&theme=github-compact&hide_border=true)
+![Kaushal's GitHub Contributions](https://ghchart.rshah.org/409ba5/Kaushal369)
+
 
 ---
 
