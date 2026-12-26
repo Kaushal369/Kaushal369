@@ -48,10 +48,6 @@ I enjoy designing backend architectures, developing RESTful APIs, and building m
 
 ---
 
-### 📌 Featured Projects
-
-Coming soon! I am continuously working on projects to demonstrate my development skills.
-
 ---
 
 ### 🛠️ Technologies & Tools
